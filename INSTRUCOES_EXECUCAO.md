@@ -4,7 +4,7 @@ Este guia explica como configurar e utilizar um ambiente virtual (`venv`) em Pyt
 
 ```text
 Traceback (most recent call last):
-  File "estatistica/atividade_desvio_padrao.py", line 19, in <module>
+  File "pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/atividade-01-desvio-padrao.py", line 19, in <module>
     import matplotlib
 ModuleNotFoundError: No module named 'matplotlib'
 ```
@@ -27,7 +27,7 @@ Se a pasta `.venv/` já estiver criada na raiz do repositório:
 
 1. Certifique-se de estar na **pasta raiz do repositório** (`data-science/`):
    ```bash
-   # Se estiver dentro de uma subpasta (como 'estatistica/'), volte para a raiz:
+   # Se estiver dentro de uma subpasta (como a pasta de uma atividade), volte para a raiz:
    cd ~/workspace/data-science
    ```
 
@@ -36,7 +36,7 @@ Se a pasta `.venv/` já estiver criada na raiz do repositório:
      ```bash
      source .venv/bin/activate
      ```
-     *(Se você já estiver dentro da pasta `estatistica/`, use `source ../.venv/bin/activate`)*
+     *(Se você já estiver dentro da pasta de uma atividade, que fica 3 níveis abaixo da raiz, use `source ../../../.venv/bin/activate`)*
    - **Windows (PowerShell)**:
      ```powershell
      .venv\Scripts\Activate.ps1
@@ -51,11 +51,11 @@ Se a pasta `.venv/` já estiver criada na raiz do repositório:
 4. Execute o script desejado:
    - Se estiver na raiz (`data-science/`):
      ```bash
-     python estatistica/atividade_desvio_padrao.py
+     python pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/atividade-01-desvio-padrao.py
      ```
-   - Se estiver dentro da pasta `estatistica/`:
+   - Se estiver dentro da pasta da atividade (`pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/`):
      ```bash
-     python atividade_desvio_padrao.py
+     python atividade-01-desvio-padrao.py
      ```
 
 5. Quando terminar, para sair do ambiente virtual:
@@ -72,21 +72,21 @@ Você pode invocar diretamente o executável do Python do ambiente virtual sem p
 - **Linux / macOS**:
   - Se estiver na raiz (`data-science/`):
     ```bash
-    ./.venv/bin/python estatistica/atividade_desvio_padrao.py
+    ./.venv/bin/python pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/atividade-01-desvio-padrao.py
     ```
-  - Se estiver dentro da pasta `estatistica/`:
+  - Se estiver dentro da pasta da atividade (`pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/`):
     ```bash
-    ../.venv/bin/python atividade_desvio_padrao.py
+    ../../../.venv/bin/python atividade-01-desvio-padrao.py
     ```
 
 - **Windows**:
   - Se estiver na raiz (`data-science\`):
     ```powershell
-    .venv\Scripts\python.exe estatistica\atividade_desvio_padrao.py
+    .venv\Scripts\python.exe pos-1035-estatistica-aplicada\entregas\atividade-01-desvio-padrao\atividade-01-desvio-padrao.py
     ```
-  - Se estiver dentro da pasta `estatistica\`:
+  - Se estiver dentro da pasta da atividade:
     ```powershell
-    ..\.venv\Scripts\python.exe atividade_desvio_padrao.py
+    ..\..\..\.venv\Scripts\python.exe atividade-01-desvio-padrao.py
     ```
 
 ---
@@ -143,10 +143,7 @@ Com o ambiente virtual ativo `(.venv)`:
 pip install -r requirements.txt
 ```
 
-As seguintes bibliotecas e suas dependências serão instaladas:
-- `matplotlib` (Geração e plotagem de gráficos)
-- `pandas` (Manipulação e formatação de tabelas de dados)
-- `numpy` (Operações numéricas e matriciais)
+Isso instala todas as bibliotecas usadas pelas entregas: as de base (`numpy`, `pandas`, `matplotlib`, `seaborn`), as de ML (`scikit-learn`, `imbalanced-learn`, `ucimlrepo`), as de coleta (`requests`, `beautifulsoup4`, `lxml`, `pyarrow`) e o `jupyter`. A lista completa, com as versões, está no [`requirements.txt`](./requirements.txt).
 
 ---
 
@@ -156,10 +153,10 @@ Exemplos de execução:
 
 ```bash
 # Atividade de Estatística (Média, Desvio Padrão e Gráficos)
-python estatistica/atividade_desvio_padrao.py
+python pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/atividade-01-desvio-padrao.py
 
-# Tutorial de Vendas
-python tutorial_python/analise_vendas_mensais.py
+# Tutorial de Python da Aula 03 (POS.1029)
+python pos-1029-analise-e-ciencia-de-dados/material/tutorial-python/analise_vendas_mensais.py
 ```
 
 ---
@@ -176,30 +173,77 @@ Para que o botão de "Run" (Play) da IDE e o autocomplete usem o `.venv` automat
 
 ---
 
-## 5. Alternativa Rápida com `uv`
+## 5. Executando Notebooks Jupyter com Kernel Global
 
-Este repositório possui suporte ao gerenciador `uv` (localizado em `.bin/uv`). Caso queira utilizá-lo:
+Se você deseja executar **notebooks `.ipynb`** de forma independente do projeto (reutilizando um kernel global em múltiplos projetos), siga os passos abaixo:
+
+### Passo 1: Instalar Jupyter globalmente (uma única vez)
+
+Em um WSL, Linux ou macOS com restrição de pacotes de sistema, use:
+
+```bash
+python3 -m pip install --break-system-packages ipykernel jupyter -U --user
+```
+
+Ou, se preferir um ambiente virtual global isolado:
+
+```bash
+python3 -m venv ~/.venv-jupyter
+source ~/.venv-jupyter/bin/activate
+python -m pip install ipykernel jupyter
+python -m ipykernel install --user --name jupyter --display-name "Python (Jupyter Global)"
+```
+
+### Passo 2: Usar notebooks em qualquer projeto
+
+1. Abra o notebook (`.ipynb`) no VS Code.
+2. No canto superior direito, clique no seletor de kernel.
+3. Escolha **"Python (Jupyter Global)"** ou o kernel registrado.
+4. Execute as células normalmente.
+
+### Passo 3: Instalar pacotes específicos do notebook
+
+Se o notebook precisar de bibliotecas extras (como `requests`, `beautifulsoup4`):
+
+- **Opção A:** Instale globalmente (recomendado para notebooks reutilizáveis):
+  ```bash
+  python3 -m pip install --break-system-packages <pacote> -U --user
+  ```
+
+- **Opção B:** Dentro do notebook, use uma célula:
+  ```python
+  import subprocess
+  import sys
+  subprocess.check_call([sys.executable, "-m", "pip", "install", "--break-system-packages", "requests"])
+  ```
+
+---
+
+## 6. Alternativa Rápida com `uv`
+
+
+Se o gerenciador [`uv`](https://docs.astral.sh/uv/) estiver instalado na máquina (ele não vem com o repositório), dá para criar o ambiente com ele:
 
 ```bash
 # 1. Criar o venv
-./.bin/uv venv .venv
+uv venv .venv
 
 # 2. Instalar os pacotes
-./.bin/uv pip install -r requirements.txt
+uv pip install -r requirements.txt
 
 # 3. Executar o script
-./.venv/bin/python estatistica/atividade_desvio_padrao.py
+./.venv/bin/python pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/atividade-01-desvio-padrao.py
 ```
 
 ---
 
-## 6. Resolução de Dúvidas e Erros Frequentes
+## 7. Resolução de Dúvidas e Erros Frequentes
 
 | Erro / Situação | Causa | Solução |
 | :--- | :--- | :--- |
 | `ModuleNotFoundError: No module named 'matplotlib'` | O terminal está usando o Python global em vez do `.venv`. | Execute `source .venv/bin/activate` ou use `./.venv/bin/python script.py`. |
-| `bash: .venv/bin/activate: No such file or directory` | O comando foi executado dentro de uma subpasta (ex: `estatistica/`). | Volte para a raiz com `cd ..` e execute `source .venv/bin/activate`, ou use `source ../.venv/bin/activate`. |
+| `bash: .venv/bin/activate: No such file or directory` | O comando foi executado dentro de uma subpasta (ex: `pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/`). | Volte para a raiz com `cd ../../..` e execute `source .venv/bin/activate`, ou use `source ../../../.venv/bin/activate`. |
 | `ensurepip is not available` ao criar o venv no Linux | Sistema Debian/Ubuntu sem o pacote `python3-venv`. | Execute `sudo apt install python3-venv python3-pip`. |
 | `Activate.ps1 cannot be loaded...` no Windows | Política de execução de scripts restrita no PowerShell. | Execute `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned`. |
-| Imagem do gráfico não abre na tela | Ambiente headless (terminal sem interface gráfica/X11). | O script detecta automaticamente e salva a imagem em [`estatistica/grafico_desvio_padrao.png`](./estatistica/grafico_desvio_padrao.png). |
+| Imagem do gráfico não abre na tela | Ambiente headless (terminal sem interface gráfica/X11). | O script detecta automaticamente e salva a imagem em [`pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/grafico_desvio_padrao.png`](./pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/grafico_desvio_padrao.png). |
 
