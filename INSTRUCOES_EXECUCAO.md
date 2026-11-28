@@ -148,6 +148,7 @@ O arquivo lista só as dependências diretas das entregas, com a versão fixada;
 | Pacote | Para quê |
 |---|---|
 | `numpy`, `pandas` | base de quase todas as entregas |
+| `openpyxl` | leitura de planilhas `.xlsx` pelo pandas (POS.1029 atividades 04 e 05) |
 | `matplotlib`, `seaborn` | gráficos (POS.1029 atividade 14, POS.1035 atividade 01, POS.1036 atividade 02) |
 | `scikit-learn` | modelos de ML (POS.1029 atividade 14, POS.1036 atividades 01 e 02) |
 | `imbalanced-learn` | SMOTE e *Random Oversampling* (POS.1036 atividade 02) |
