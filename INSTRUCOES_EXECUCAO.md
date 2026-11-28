@@ -143,10 +143,7 @@ Com o ambiente virtual ativo `(.venv)`:
 pip install -r requirements.txt
 ```
 
-As seguintes bibliotecas e suas dependências serão instaladas:
-- `matplotlib` (Geração e plotagem de gráficos)
-- `pandas` (Manipulação e formatação de tabelas de dados)
-- `numpy` (Operações numéricas e matriciais)
+Isso instala todas as bibliotecas usadas pelas entregas: as de base (`numpy`, `pandas`, `matplotlib`, `seaborn`), as de ML (`scikit-learn`, `imbalanced-learn`, `ucimlrepo`), as de coleta (`requests`, `beautifulsoup4`, `lxml`, `pyarrow`) e o `jupyter`. A lista completa, com as versões, está no [`requirements.txt`](./requirements.txt).
 
 ---
 
@@ -158,8 +155,8 @@ Exemplos de execução:
 # Atividade de Estatística (Média, Desvio Padrão e Gráficos)
 python pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/atividade-01-desvio-padrao.py
 
-# Tutorial de Vendas
-python tutorial_python/analise_vendas_mensais.py
+# Tutorial de Python da Aula 03 (POS.1029)
+python pos-1029-analise-e-ciencia-de-dados/material/tutorial-python/analise_vendas_mensais.py
 ```
 
 ---
@@ -225,14 +222,14 @@ Se o notebook precisar de bibliotecas extras (como `requests`, `beautifulsoup4`)
 ## 6. Alternativa Rápida com `uv`
 
 
-Este repositório possui suporte ao gerenciador `uv` (localizado em `.bin/uv`). Caso queira utilizá-lo:
+Se o gerenciador [`uv`](https://docs.astral.sh/uv/) estiver instalado na máquina (ele não vem com o repositório), dá para criar o ambiente com ele:
 
 ```bash
 # 1. Criar o venv
-./.bin/uv venv .venv
+uv venv .venv
 
 # 2. Instalar os pacotes
-./.bin/uv pip install -r requirements.txt
+uv pip install -r requirements.txt
 
 # 3. Executar o script
 ./.venv/bin/python pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/atividade-01-desvio-padrao.py
@@ -245,7 +242,7 @@ Este repositório possui suporte ao gerenciador `uv` (localizado em `.bin/uv`). 
 | Erro / Situação | Causa | Solução |
 | :--- | :--- | :--- |
 | `ModuleNotFoundError: No module named 'matplotlib'` | O terminal está usando o Python global em vez do `.venv`. | Execute `source .venv/bin/activate` ou use `./.venv/bin/python script.py`. |
-| `bash: .venv/bin/activate: No such file or directory` | O comando foi executado dentro de uma subpasta (ex: `pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/`). | Volte para a raiz com `cd ../..` e execute `source .venv/bin/activate`, ou use `source ../../.venv/bin/activate`. |
+| `bash: .venv/bin/activate: No such file or directory` | O comando foi executado dentro de uma subpasta (ex: `pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/`). | Volte para a raiz com `cd ../../..` e execute `source .venv/bin/activate`, ou use `source ../../../.venv/bin/activate`. |
 | `ensurepip is not available` ao criar o venv no Linux | Sistema Debian/Ubuntu sem o pacote `python3-venv`. | Execute `sudo apt install python3-venv python3-pip`. |
 | `Activate.ps1 cannot be loaded...` no Windows | Política de execução de scripts restrita no PowerShell. | Execute `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned`. |
 | Imagem do gráfico não abre na tela | Ambiente headless (terminal sem interface gráfica/X11). | O script detecta automaticamente e salva a imagem em [`pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/grafico_desvio_padrao.png`](./pos-1035-estatistica-aplicada/entregas/atividade-01-desvio-padrao/grafico_desvio_padrao.png). |
