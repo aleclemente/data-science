@@ -14,4 +14,6 @@ Responder às 10 questões do laboratório sobre as matrículas do IFRN (dados s
 
 ## Como rodar
 
-O notebook rodou no Colab, lendo os dados de uma pasta do Google Drive (`/content/drive/MyDrive/aula04_laboratorio_dados/dados/`). Para rodar a partir do repositório, troque esse caminho por `../../material/aula-04-numpy-pandas-i/dados/` e tire a célula do `drive.mount`.
+O notebook lê os dados do próprio repositório, em `../../material/aula-04-numpy-pandas-i/dados/`, e roda a partir desta pasta, com o `.venv` da raiz ([INSTRUCOES_EXECUCAO.md](../../../INSTRUCOES_EXECUCAO.md)). No Colab, a primeira célula clona o repositório e entra nesta pasta, então o botão "Open in Colab" funciona sem o Google Drive.
+
+A entrega rodou no Colab, lendo uma cópia dos dados no Google Drive (`/content/drive/MyDrive/aula04_laboratorio_dados/dados/`); em 28/11 o caminho passou a ser o do repositório, com os mesmos dados. As saídas salvas são as do Colab (pandas 2): rodando com o pandas 3 do `requirements.txt`, só muda a apresentação (o tipo `str` no lugar de `object` e o uso de memória), não os números.
