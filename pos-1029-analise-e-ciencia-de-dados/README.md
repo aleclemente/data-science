@@ -9,12 +9,12 @@
 
 | Atividade | Tema | Avaliada | Notebook |
 |---|---|---|---|
-| [04](entregas/atividade-04-numpy-pandas-i/) | Laboratório NumPy e Pandas I: leitura, `loc`/`iloc`, filtragem e ausentes nas matrículas do IFRN (sintéticas) | sim | Colab com Google Drive |
-| [05](entregas/atividade-05-pandas-ii-agrupamentos-joins/) | Laboratório Pandas II: `groupby`, `agg`, `pivot_table`, `merge` e *method chaining* | sim | Colab com Google Drive |
+| [04](entregas/atividade-04-numpy-pandas-i/) | Laboratório NumPy e Pandas I: leitura, `loc`/`iloc`, filtragem e ausentes nas matrículas do IFRN (sintéticas) | sim | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1029-analise-e-ciencia-de-dados/entregas/atividade-04-numpy-pandas-i/atividade-04-numpy-pandas-i.ipynb) |
+| [05](entregas/atividade-05-pandas-ii-agrupamentos-joins/) | Laboratório Pandas II: `groupby`, `agg`, `pivot_table`, `merge` e *method chaining* | sim | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1029-analise-e-ciencia-de-dados/entregas/atividade-05-pandas-ii-agrupamentos-joins/atividade-05-pandas-ii-agrupamentos-joins.ipynb) |
 | [06](entregas/atividade-06-processos-e-fontes-de-dados/) | Processos e fontes de dados: API do CNES, SQLite, CSV/Parquet e ética do scraping | sim | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1029-analise-e-ciencia-de-dados/entregas/atividade-06-processos-e-fontes-de-dados/atividade-06-processos-e-fontes-de-dados.ipynb) |
 | [07](entregas/atividade-07-coleta-via-api/) | Mini-projeto: coleta de dataset real via API (IBGE e TSE), com proveniência | sim | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1029-analise-e-ciencia-de-dados/entregas/atividade-07-coleta-via-api/atividade-07-coleta-via-api.ipynb) |
 | [08](entregas/atividade-08-web-scraping/) | Web scraping com BeautifulSoup, respeitando o `robots.txt` | sim | local (precisa do mini-site do material) |
-| [09](entregas/atividade-09-qualidade-limpeza/) | Qualidade de dados e limpeza (triagem de pronto atendimento) | não (treino) | Colab com Google Drive |
+| [09](entregas/atividade-09-qualidade-limpeza/) | Qualidade de dados e limpeza (triagem de pronto atendimento) | não (treino) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1029-analise-e-ciencia-de-dados/entregas/atividade-09-qualidade-limpeza/atividade-09-qualidade-limpeza.ipynb) |
 | [10](entregas/atividade-10-pipeline-limpeza/) | Pipeline de limpeza completo, com dataset limpo e dicionário de dados | sim | local |
 | [14](entregas/atividade-14-scikit-learn-fluxo-ml/) | scikit-learn e o fluxo de ML: quem vai ficar insatisfeito? | sim | local |
 
