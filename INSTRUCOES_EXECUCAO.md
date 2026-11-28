@@ -143,7 +143,22 @@ Com o ambiente virtual ativo `(.venv)`:
 pip install -r requirements.txt
 ```
 
-Isso instala todas as bibliotecas usadas pelas entregas: as de base (`numpy`, `pandas`, `matplotlib`, `seaborn`), as de ML (`scikit-learn`, `imbalanced-learn`, `ucimlrepo`), as de coleta (`requests`, `beautifulsoup4`, `lxml`, `pyarrow`) e o `jupyter`. A lista completa, com as versões, está no [`requirements.txt`](./requirements.txt).
+O arquivo lista só as dependências diretas das entregas, com a versão fixada; o pip instala as indiretas sozinho.
+
+| Pacote | Para quê |
+|---|---|
+| `numpy`, `pandas` | base de quase todas as entregas |
+| `openpyxl` | leitura de planilhas `.xlsx` pelo pandas (POS.1029 atividades 04 e 05) |
+| `matplotlib`, `seaborn` | gráficos (POS.1029 atividade 14, POS.1035 atividade 01, POS.1036 atividade 02) |
+| `scikit-learn` | modelos de ML (POS.1029 atividade 14, POS.1036 atividades 01 e 02) |
+| `imbalanced-learn` | SMOTE e *Random Oversampling* (POS.1036 atividade 02) |
+| `ucimlrepo` | download dos datasets do UCI (POS.1036 atividades 01 e 02) |
+| `requests` | coleta por API e scraping (POS.1029 atividades 06, 07 e 08) |
+| `beautifulsoup4` | web scraping (POS.1029 atividade 08, com o `html.parser`, que já vem com o Python) |
+| `pyarrow` | exportação para Parquet (POS.1029 atividade 06) |
+| `jupyter` | rodar os notebooks localmente |
+
+Alguns notebooks do material do professor usam pacotes que as entregas não usam (`plotly` na Aula 12, `lxml` na Aula 08). Para rodá-los, instale à parte: `pip install plotly lxml`.
 
 ---
 
