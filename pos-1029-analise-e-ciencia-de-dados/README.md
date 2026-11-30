@@ -18,7 +18,7 @@
 | [10](entregas/atividade-10-pipeline-limpeza/) | Pipeline de limpeza completo, com dataset limpo e dicionário de dados | sim | local |
 | [14](entregas/atividade-14-scikit-learn-fluxo-ml/) | scikit-learn e o fluxo de ML: quem vai ficar insatisfeito? | sim | local |
 
-Uma atividade só entra aqui depois do prazo de entrega. Nas Aulas 01 a 03, 11, 12 e 15, a avaliação foi só por formulário. O trabalho final (Aula 13, Projeto AED) usa dados privados e vai ganhar aqui só um resumo, depois do prazo.
+Uma atividade só entra aqui depois do prazo de entrega. Nas Aulas 01 a 03, 11, 12 e 15 a 17, a avaliação foi só por formulário. O trabalho final (Aula 13, Projeto AED) usa dados privados e vai ganhar aqui só um resumo, depois do prazo.
 
 ## Material do professor
 
@@ -38,5 +38,7 @@ Uma atividade só entra aqui depois do prazo de entrega. Nas Aulas 01 a 03, 11, 
 | 12 | Laboratório: Matplotlib, Seaborn e Plotly | [aula-12-lab-matplotlib-seaborn-plotly/](material/aula-12-lab-matplotlib-seaborn-plotly/) |
 | 14 | scikit-learn: fluxo de trabalho em ML | [aula-14-scikit-learn-fluxo-ml/](material/aula-14-scikit-learn-fluxo-ml/) |
 | 15 | Laboratório: modelos de classificação (apostila, slides, notebooks e dados) | [aula-15-modelos-classificacao/](material/aula-15-modelos-classificacao/) |
+| 16 | Laboratório: regressão e agrupamento (apostila, slides, notebooks e dados do Kaggle: Medical Cost, Mall Customers e Fish Market) | [aula-16-regressao-agrupamento/](material/aula-16-regressao-agrupamento/) |
+| 17 | Dashboards, storytelling, ética, privacidade e viés (apostila, slides, notebooks, dashboard em Streamlit e dados do Our World in Data e da ProPublica/COMPAS) | [aula-17-comunicacao-e-etica/](material/aula-17-comunicacao-e-etica/) |
 | — | A disciplina: ementa, cronograma 2026.2, sistema de avaliação e o PPC da especialização | [disciplina/](material/disciplina/) |
 | — | Tutorial de Python, o livro da Aula 03 (PDF e scripts de exemplo) | [tutorial-python/](material/tutorial-python/) |
