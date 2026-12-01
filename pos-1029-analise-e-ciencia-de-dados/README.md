@@ -36,6 +36,7 @@ Uma atividade só entra aqui depois do prazo de entrega. Nas Aulas 01 a 03, 11, 
 | 10 | Pipeline de limpeza completo | [aula-10-pipeline-limpeza/](material/aula-10-pipeline-limpeza/) |
 | 11 | Fundamentos de AED e estatística descritiva (apostila, notebooks e dados; a avaliação foi formulário) | [aula-11-aed-estatistica-descritiva/](material/aula-11-aed-estatistica-descritiva/) |
 | 12 | Laboratório: Matplotlib, Seaborn e Plotly | [aula-12-lab-matplotlib-seaborn-plotly/](material/aula-12-lab-matplotlib-seaborn-plotly/) |
+| 13 | Projeto AED: análise de dataset real (enunciado, apostila, exemplo comentado de aluguéis do Kaggle, notebook-modelo e dados) | [aula-13-projeto-aed/](material/aula-13-projeto-aed/) |
 | 14 | scikit-learn: fluxo de trabalho em ML | [aula-14-scikit-learn-fluxo-ml/](material/aula-14-scikit-learn-fluxo-ml/) |
 | 15 | Laboratório: modelos de classificação (apostila, slides, notebooks e dados) | [aula-15-modelos-classificacao/](material/aula-15-modelos-classificacao/) |
 | 16 | Laboratório: regressão e agrupamento (apostila, slides, notebooks e dados do Kaggle: Medical Cost, Mall Customers e Fish Market) | [aula-16-regressao-agrupamento/](material/aula-16-regressao-agrupamento/) |
