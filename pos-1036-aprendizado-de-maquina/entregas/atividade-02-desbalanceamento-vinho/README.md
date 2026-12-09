@@ -12,7 +12,7 @@ Está na última célula do [estudo de caso do vinho](../../material/estudo_de_c
 
 ## Arquivos
 
-- [atividade-02-desbalanceamento-vinho.ipynb](atividade-02-desbalanceamento-vinho.ipynb): o ponto de partida, uma cópia do estudo de caso do professor. A resolução entra no fim.
+- [atividade-02-desbalanceamento-vinho.ipynb](atividade-02-desbalanceamento-vinho.ipynb): o ponto de partida, uma cópia do estudo de caso do professor. A resolução (as duas estratégias, com conclusões) está no fim.
 
 ## Como rodar
 
