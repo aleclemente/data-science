@@ -11,8 +11,9 @@
 |---|---|---|---|
 | [01](entregas/atividade-01-desvio-padrao/) | A média e a menor variação dos dados; desvio padrão amostral | não (exercício) | script Python |
 | [02](entregas/atividade-02-fatores-valor-adicionado/) | Fatores relevantes para o Valor Adicionado dos municípios do RN (Indústria, Serviços e Administração Pública) | sim (em grupo) | artigo (.docx) e dados do SIDRA |
+| [03](entregas/atividade-03-venda-perdida-por-falta/) | Trabalho final: venda perdida por falta de itens num restaurante, com intervalo de confiança e teste de permutação | sim | notebook e slides |
 
-Uma atividade só entra aqui depois do prazo de entrega. O trabalho final usa dados privados e vai ganhar aqui só um resumo, depois do prazo.
+Uma atividade só entra aqui depois do prazo de entrega. O trabalho final usa as tabelas do restaurante já pseudonimizadas, publicadas na pasta do Projeto AED de POS.1029.
 
 ## Material do professor
 

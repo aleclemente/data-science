@@ -16,9 +16,10 @@
 | [08](entregas/atividade-08-web-scraping/) | Web scraping com BeautifulSoup, respeitando o `robots.txt` | sim | local (precisa do mini-site do material) |
 | [09](entregas/atividade-09-qualidade-limpeza/) | Qualidade de dados e limpeza (triagem de pronto atendimento) | não (treino) | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1029-analise-e-ciencia-de-dados/entregas/atividade-09-qualidade-limpeza/atividade-09-qualidade-limpeza.ipynb) |
 | [10](entregas/atividade-10-pipeline-limpeza/) | Pipeline de limpeza completo, com dataset limpo e dicionário de dados | sim | local |
+| [13](entregas/atividade-13-projeto-aed/) | Projeto AED, o trabalho final: vendas e faltas de itens de um restaurante real (dados pseudonimizados) | sim | local |
 | [14](entregas/atividade-14-scikit-learn-fluxo-ml/) | scikit-learn e o fluxo de ML: quem vai ficar insatisfeito? | sim | local |
 
-Uma atividade só entra aqui depois do prazo de entrega. Nas Aulas 01 a 03, 11, 12 e 15 a 17, a avaliação foi só por formulário. O trabalho final (Aula 13, Projeto AED) usa dados privados e vai ganhar aqui só um resumo, depois do prazo.
+Uma atividade só entra aqui depois do prazo de entrega. Nas Aulas 01 a 03, 11, 12 e 15 a 17, a avaliação foi só por formulário. O trabalho final (Aula 13, Projeto AED) usa as tabelas do restaurante já pseudonimizadas, publicadas na própria pasta.
 
 ## Material do professor
 

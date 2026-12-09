@@ -148,10 +148,11 @@ O arquivo lista só as dependências diretas das entregas, com a versão fixada;
 | Pacote | Para quê |
 |---|---|
 | `numpy`, `pandas` | base de quase todas as entregas |
-| `openpyxl` | leitura de planilhas `.xlsx` pelo pandas (POS.1029 atividades 04 e 05) |
+| `openpyxl` | leitura de planilhas `.xlsx` pelo pandas (POS.1029 atividades 04 e 05, POS.1036 atividade 03) |
 | `matplotlib`, `seaborn` | gráficos (POS.1029 atividade 14, POS.1035 atividade 01, POS.1036 atividade 02) |
-| `scikit-learn` | modelos de ML (POS.1029 atividade 14, POS.1036 atividades 01 e 02) |
+| `scikit-learn` | modelos de ML (POS.1029 atividade 14, POS.1036 atividades 01, 02 e 03) |
 | `imbalanced-learn` | SMOTE e *Random Oversampling* (POS.1036 atividade 02) |
+| `xgboost` | XGBoost (POS.1036 atividade 03) |
 | `ucimlrepo` | download dos datasets do UCI (POS.1036 atividades 01 e 02) |
 | `requests` | coleta por API e scraping (POS.1029 atividades 06, 07 e 08) |
 | `beautifulsoup4` | web scraping (POS.1029 atividade 08, com o `html.parser`, que já vem com o Python) |
