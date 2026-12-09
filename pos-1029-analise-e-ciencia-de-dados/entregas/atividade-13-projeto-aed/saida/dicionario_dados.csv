@@ -1,0 +1,28 @@
+arquivo,coluna,tipo,descricao,unidade
+aed_restaurante_item_dia_limpo.csv,data,data,dia do caixa,dia
+aed_restaurante_item_dia_limpo.csv,codigo,categórica nominal,código do produto no sistema,—
+aed_restaurante_item_dia_limpo.csv,qtd_vendida,numérica discreta,unidades vendidas no dia,unid.
+aed_restaurante_item_dia_limpo.csv,valor_vendido,numérica contínua,"receita do item no dia, sem taxa de serviço",R$
+aed_restaurante_item_dia_limpo.csv,qtd_cancelada_falta,numérica discreta,unidades canceladas com motivo item em falta,unid.
+aed_restaurante_item_dia_limpo.csv,valor_cancelado_falta,numérica contínua,valor cancelado por falta (piso da venda perdida),R$
+aed_restaurante_item_dia_limpo.csv,qtd_cancelada_outros,numérica discreta,unidades canceladas por outros motivos,unid.
+aed_restaurante_item_dia_limpo.csv,valor_cancelado_outros,numérica contínua,valor cancelado por outros motivos,R$
+aed_restaurante_item_dia_limpo.csv,n_cancelamentos_falta,numérica discreta,linhas de cancelamento por falta no dia,contagem
+aed_restaurante_item_dia_limpo.csv,dia_semana,categórica ordinal,"ter a dom, calculado pela data",—
+aed_restaurante_item_dia_limpo.csv,feriado,categórica nominal,nome do feriado do dia; vazio se não houver,—
+aed_restaurante_item_dia_limpo.csv,comandas_dia,numérica discreta,comandas fechadas no dia (todos os caixas),contagem
+aed_restaurante_item_dia_limpo.csv,garcons_dia,numérica discreta,garçons distintos com comanda no dia,contagem
+aed_restaurante_item_dia_limpo.csv,preco_medio,numérica contínua,valor_vendido / qtd_vendida; vazio sem venda,R$ por unid.
+aed_restaurante_item_dia_limpo.csv,produto,categórica nominal,nome do item,—
+aed_restaurante_item_dia_limpo.csv,grupo,categórica nominal,grupo do cardápio,—
+aed_restaurante_item_dia_limpo.csv,subgrupo,categórica nominal,subgrupo do cardápio,—
+aed_restaurante_dia_limpo.csv,data,data,dia do caixa,dia
+aed_restaurante_dia_limpo.csv,receita,numérica contínua,soma de valor_vendido do salão no dia,R$
+aed_restaurante_dia_limpo.csv,falta,numérica contínua,soma de valor_cancelado_falta no dia,R$
+aed_restaurante_dia_limpo.csv,itens_com_falta,numérica discreta,itens distintos com falta registrada no dia,contagem
+aed_restaurante_dia_limpo.csv,comandas,numérica discreta,comandas fechadas no dia,contagem
+aed_restaurante_dia_limpo.csv,garcons,numérica discreta,garçons distintos com comanda no dia,contagem
+aed_restaurante_dia_limpo.csv,feriado,categórica nominal,nome do feriado do dia; vazio se não houver,—
+aed_restaurante_dia_limpo.csv,dia_semana,categórica ordinal,"ter a dom, calculado pela data",—
+aed_restaurante_dia_limpo.csv,tipo_dia,categórica nominal,ter-sex ou fim de semana,—
+aed_restaurante_dia_limpo.csv,teve_falta,booleana,algum item teve falta registrada no dia,—
