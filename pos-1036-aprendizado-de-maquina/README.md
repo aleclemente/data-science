@@ -11,9 +11,8 @@
 |---|---|---|---|
 | [01](entregas/atividade-01-centroides-cancer-de-mama/) | Detecção de câncer de mama com centroides médios (Breast Cancer Wisconsin) | sim | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1036-aprendizado-de-maquina/entregas/atividade-01-centroides-cancer-de-mama/atividade-01-centroides-cancer-de-mama.ipynb) |
 | [02](entregas/atividade-02-desbalanceamento-vinho/) | Lidando com o desbalanceamento de classes (vinho): Random Oversampling e SMOTE | sim | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1036-aprendizado-de-maquina/entregas/atividade-02-desbalanceamento-vinho/atividade-02-desbalanceamento-vinho.ipynb) |
-| [03](entregas/atividade-03-reprodutibilidade-artigo/) | Reprodutibilidade e análise crítica: reprodução de um artigo de previsão de demanda de restaurante | sim | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aleclemente/data-science/blob/main/pos-1036-aprendizado-de-maquina/entregas/atividade-03-reprodutibilidade-artigo/atividade-03-reprodutibilidade-hossain-parvin.ipynb) |
 
-Uma atividade só entra aqui depois do prazo de entrega.
+Uma atividade só entra aqui depois do prazo de entrega. A 03 (reprodutibilidade de um artigo de ML) entra aqui depois do prazo, em 14/12.
 
 ## Material do professor
 
