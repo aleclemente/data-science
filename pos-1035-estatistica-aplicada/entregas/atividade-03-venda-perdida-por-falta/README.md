@@ -1,5 +1,7 @@
 # Atividade 03 — Trabalho final: venda perdida por falta de itens
 
+> Entregue em 07/12/2026: só a apresentação (slides). O notebook é material de apoio e não foi entregue.
+
 **Disciplina:** POS.1035 — Estatística Aplicada à Ciência de Dados · **Professor:** João Maria Filgueira · **Avaliada:** sim (trabalho final, individual) · **Entregue no SUAP em:** 07/12/2026
 
 ## Enunciado
